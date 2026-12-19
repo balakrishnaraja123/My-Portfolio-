@@ -1,0 +1,1679 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth" data-accent="blue">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mangali Balakrishna | Data &amp; Analytics Professional</title>
+  <meta name="description" content="Portfolio of Mangali Balakrishna — Data &amp; Analytics professional with 3 years of experience at Amazon in Last Mile Analytics &amp; Quality. AWS Certified Data Engineer - Associate." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Theme Accent Variables */
+    :root,
+    html[data-accent="blue"] {
+      --accent-1: #2563EB;
+      --accent-2: #38BDF8;
+      --accent-soft: rgba(37, 99, 235, 0.14);
+      --accent-border: rgba(56, 189, 248, 0.45);
+      --accent-glow: rgba(37, 99, 235, 0.28);
+    }
+    html[data-accent="emerald"] {
+      --accent-1: #059669;
+      --accent-2: #34D399;
+      --accent-soft: rgba(5, 150, 105, 0.14);
+      --accent-border: rgba(52, 211, 153, 0.45);
+      --accent-glow: rgba(5, 150, 105, 0.28);
+    }
+    html[data-accent="amber"] {
+      --accent-1: #D97706;
+      --accent-2: #FBBF24;
+      --accent-soft: rgba(217, 119, 6, 0.14);
+      --accent-border: rgba(251, 191, 36, 0.45);
+      --accent-glow: rgba(217, 119, 6, 0.28);
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+
+    /* Accent Utilities */
+    .accent-text {
+      color: var(--accent-2);
+    }
+    html:not(.dark) .accent-text {
+      color: var(--accent-1);
+    }
+    .accent-gradient {
+      background-image: linear-gradient(135deg, var(--accent-1), var(--accent-2));
+    }
+    .accent-bg-soft {
+      background-color: var(--accent-soft);
+      border-color: var(--accent-border);
+    }
+    .accent-node-active {
+      border-color: var(--accent-2) !important;
+      background-color: var(--accent-soft);
+      box-shadow: 0 0 24px var(--accent-glow);
+    }
+
+    /* Glassmorphic Surfaces */
+    .glass-card {
+      background: rgba(255, 255, 255, 0.82);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(148, 163, 184, 0.28);
+    }
+    .dark .glass-card {
+      background: rgba(15, 23, 42, 0.72);
+      border: 1px solid rgba(51, 65, 85, 0.72);
+    }
+
+    /* Scroll Progress Bar */
+    #scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      z-index: 60;
+      background: linear-gradient(90deg, var(--accent-1), var(--accent-2));
+      transition: width 0.08s linear;
+    }
+
+    /* Pipeline Connector Pulse */
+    .flow-track {
+      position: relative;
+      overflow: hidden;
+    }
+    .flow-pulse {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      background: linear-gradient(90deg, transparent, var(--accent-2), transparent);
+      transition: opacity 0.25s ease;
+    }
+    .flow-active .flow-pulse-h {
+      opacity: 1;
+      animation: pulseH 1.4s linear infinite;
+    }
+    .flow-active .flow-pulse-v {
+      opacity: 1;
+      background: linear-gradient(180deg, transparent, var(--accent-2), transparent);
+      animation: pulseV 1.4s linear infinite;
+    }
+    @keyframes pulseH {
+      0% { transform: translateX(-100%); }
+      100% { transform: translateX(100%); }
+    }
+    @keyframes pulseV {
+      0% { transform: translateY(-100%); }
+      100% { transform: translateY(100%); }
+    }
+
+    /* 3D Tilt Wrapper for AWS Badge */
+    .badge-tilt-wrap {
+      perspective: 900px;
+    }
+    #aws-badge-card {
+      transform-style: preserve-3d;
+      transition: transform 0.22s ease-out;
+      will-change: transform;
+    }
+
+    /* Reveal Animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Print Styles: Clean Single-Page ATS Resume */
+    #print-resume-sheet {
+      display: none;
+    }
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 0.45in;
+      }
+      body > *:not(#print-resume-sheet) {
+        display: none !important;
+      }
+      #print-resume-sheet {
+        display: block !important;
+        background: #ffffff !important;
+        color: #0f172a !important;
+        font-family: 'Inter', Arial, sans-serif !important;
+        font-size: 10.5px !important;
+        line-height: 1.38 !important;
+      }
+      #print-resume-sheet a {
+        color: #1d4ed8 !important;
+        text-decoration: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased selection:bg-sky-500/30">
+  <!-- Scroll Progress Indicator -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Toast Notification -->
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-[90] pointer-events-none opacity-0 translate-y-3 transition-all duration-300">
+    <div class="px-4 py-2.5 rounded-xl bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 text-xs font-semibold shadow-xl flex items-center gap-2 border border-slate-700 dark:border-slate-300">
+      <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+      <span id="toast-message">Copied to clipboard</span>
+    </div>
+  </div>
+
+  <!-- ==================== STICKY NAVBAR ==================== -->
+  <header class="sticky top-0 z-40 backdrop-blur-lg bg-white/80 dark:bg-slate-950/80 border-b border-slate-200/80 dark:border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <!-- Brand -->
+      <a href="#overview" class="flex items-center gap-2.5 group shrink-0">
+        <div class="w-9 h-9 rounded-xl accent-gradient text-white font-extrabold text-sm flex items-center justify-center shadow-md">
+          MB
+        </div>
+        <div class="leading-tight">
+          <p class="font-extrabold text-sm tracking-tight">Mangali Balakrishna</p>
+          <p class="text-[11px] font-mono text-slate-500 dark:text-slate-400">Data &amp; Analytics</p>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center gap-5 text-xs font-semibold text-slate-600 dark:text-slate-300">
+        <a href="#overview" class="hover:text-sky-500 transition-colors">Overview</a>
+        <a href="#skills" class="hover:text-sky-500 transition-colors">Competencies</a>
+        <a href="#experience" class="hover:text-sky-500 transition-colors">Experience</a>
+        <a href="#pipeline" class="hover:text-sky-500 transition-colors">Pipeline</a>
+        <a href="#projects" class="hover:text-sky-500 transition-colors">Projects</a>
+        <a href="#credentials" class="hover:text-sky-500 transition-colors">Credentials</a>
+        <a href="#contact" class="hover:text-sky-500 transition-colors">Contact</a>
+      </nav>
+
+      <!-- Right Controls -->
+      <div class="flex items-center gap-2">
+        <!-- LinkedIn Link -->
+        <a href="https://www.linkedin.com/in/mangali-balakrishna-380380254?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" title="LinkedIn Profile" class="p-2 rounded-xl glass-card hover:scale-105 transition-transform text-sky-600 dark:text-sky-400">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M8.34 17V10.67H6.24V17H8.34M7.29 9.8A1.22 1.22 0 1 0 7.29 7.36A1.22 1.22 0 0 0 7.29 9.8M17.76 17V13.43C17.76 11.52 16.74 10.63 15.38 10.63C14.28 10.63 13.79 11.23 13.52 11.66V10.67H11.42C11.45 11.26 11.42 17 11.42 17H13.52V13.46C13.52 13.27 13.53 13.08 13.59 12.95C13.74 12.57 14.09 12.18 14.68 12.18C15.45 12.18 15.66 12.76 15.66 13.62V17H17.76Z"/></svg>
+        </a>
+
+        <!-- Accent Switcher -->
+        <div class="hidden sm:flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl glass-card" role="group" aria-label="Accent color theme">
+          <button type="button" data-accent-btn="blue" title="Azure Blue" aria-label="Azure Blue theme" class="w-4 h-4 rounded-full bg-blue-500 ring-2 ring-offset-2 ring-offset-white dark:ring-offset-slate-900 ring-blue-400 transition-transform hover:scale-110"></button>
+          <button type="button" data-accent-btn="emerald" title="Emerald Teal" aria-label="Emerald Teal theme" class="w-4 h-4 rounded-full bg-emerald-500 transition-transform hover:scale-110"></button>
+          <button type="button" data-accent-btn="amber" title="Amber Gold" aria-label="Amber Gold theme" class="w-4 h-4 rounded-full bg-amber-500 transition-transform hover:scale-110"></button>
+        </div>
+
+        <!-- Dark / Light Mode Toggle -->
+        <button type="button" id="theme-toggle" aria-label="Toggle dark or light mode" class="p-2 rounded-xl glass-card hover:scale-105 transition-transform">
+          <svg id="icon-sun" class="w-4 h-4 hidden dark:block text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>
+          <svg id="icon-moon" class="w-4 h-4 block dark:hidden text-slate-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+
+        <!-- Resume Modal CTA -->
+        <button type="button" data-open-resume="true" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl accent-gradient text-white text-xs font-bold shadow-md hover:opacity-95 transition-opacity">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          <span>Resume</span>
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button type="button" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden p-2 rounded-xl glass-card">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200/80 dark:border-slate-800/80 bg-white/95 dark:bg-slate-950/95 px-4 py-3 space-y-1">
+      <a href="#overview" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Overview</a>
+      <a href="#skills" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Competencies</a>
+      <a href="#experience" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Experience</a>
+      <a href="#pipeline" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Reporting Pipeline</a>
+      <a href="#projects" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Projects</a>
+      <a href="#credentials" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Credentials</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Contact</a>
+      <div class="pt-2 flex items-center justify-between gap-2 border-t border-slate-200 dark:border-slate-800">
+        <div class="flex items-center gap-2">
+          <button type="button" data-accent-btn="blue" aria-label="Azure Blue" class="w-5 h-5 rounded-full bg-blue-500"></button>
+          <button type="button" data-accent-btn="emerald" aria-label="Emerald Teal" class="w-5 h-5 rounded-full bg-emerald-500"></button>
+          <button type="button" data-accent-btn="amber" aria-label="Amber Gold" class="w-5 h-5 rounded-full bg-amber-500"></button>
+        </div>
+        <button type="button" data-open-resume="true" class="px-3.5 py-2 rounded-xl accent-gradient text-white text-xs font-bold">View ATS Resume</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== 1. HERO & PROFESSIONAL SUMMARY ==================== -->
+    <section id="overview" class="relative overflow-hidden py-14 sm:py-20">
+      <div class="absolute inset-0 -z-10 pointer-events-none">
+        <div class="absolute -top-24 left-1/4 w-96 h-96 rounded-full blur-3xl opacity-20 accent-gradient"></div>
+        <div class="absolute bottom-0 right-1/4 w-80 h-80 rounded-full blur-3xl opacity-15 bg-sky-500"></div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <!-- Left Content -->
+          <div class="lg:col-span-8 space-y-5">
+            <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1.5 rounded-full accent-bg-soft border text-xs font-mono font-semibold accent-text">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              <span>AWS Certified Data Engineer - Associate (DEA-C01)</span>
+              <span class="text-slate-400">&bull;</span>
+              <span>Hyderabad</span>
+            </div>
+
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.08]">
+              Mangali Balakrishna
+            </h1>
+
+            <p class="text-base sm:text-lg font-semibold text-slate-700 dark:text-slate-300">
+              Data Quality &amp; Business Analyst (Quality Specialist I) at Amazon &bull; Last Mile Analytics &amp; Quality
+            </p>
+
+            <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed max-w-3xl">
+              Data &amp; Analytics professional with 3 years of experience at Amazon in Last Mile Analytics &amp; Quality, specializing in SQL-based analysis, business intelligence, and operational reporting. Skilled in Amazon Redshift, Power BI, and Advanced Excel, with experience in KPI analytics, percentile-based productivity reporting (P30/P50/P70/P90), and root cause analysis. Contributed to a 20% improvement in delivery efficiency and 30% reduction in manual reporting effort through data-driven insights and reporting improvements. AWS Certified Data Engineer - Associate.
+            </p>
+
+            <!-- Contact Pills -->
+            <div class="flex flex-wrap items-center gap-2.5 pt-1 text-xs font-mono">
+              <a href="tel:+919949292889" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl glass-card hover:border-sky-400 transition-colors">
+                <span>+91-9949292889</span>
+              </a>
+              <a href="mailto:balakrishnaraja333@gmail.com" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl glass-card hover:border-sky-400 transition-colors">
+                <span>balakrishnaraja333@gmail.com</span>
+              </a>
+              <a href="https://www.linkedin.com/in/mangali-balakrishna-380380254?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl glass-card text-sky-600 dark:text-sky-400 font-semibold hover:border-sky-400 transition-colors">
+                <span>LinkedIn Profile &nearr;</span>
+              </a>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-wrap items-center gap-3 pt-2">
+              <button type="button" data-open-resume="true" class="px-5 py-3 rounded-xl accent-gradient text-white font-bold text-sm shadow-lg hover:opacity-95 transition-opacity">
+                View / Download ATS Resume
+              </button>
+              <a href="#projects" class="px-5 py-3 rounded-xl glass-card font-bold text-sm hover:border-sky-400 transition-colors">
+                Explore Projects
+              </a>
+              <a href="#contact" class="px-5 py-3 rounded-xl glass-card font-bold text-sm hover:border-sky-400 transition-colors">
+                Contact Me
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Quick Executive Summary Card -->
+          <div class="lg:col-span-4">
+            <div class="glass-card rounded-3xl p-6 space-y-4 shadow-xl">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-mono uppercase tracking-wider accent-text font-bold">Profile Snapshot</span>
+                <span class="px-2.5 py-1 rounded-lg text-[11px] font-mono bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 font-semibold">Amazon &bull; Hyderabad</span>
+              </div>
+              <div class="space-y-3 text-sm">
+                <div class="flex justify-between gap-2 py-2 border-b border-slate-200/70 dark:border-slate-800">
+                  <span class="text-slate-500 dark:text-slate-400">Current Role</span>
+                  <span class="font-semibold text-right">Quality Specialist I</span>
+                </div>
+                <div class="flex justify-between gap-2 py-2 border-b border-slate-200/70 dark:border-slate-800">
+                  <span class="text-slate-500 dark:text-slate-400">Core Stack</span>
+                  <span class="font-semibold text-right">Redshift, SQL, Power BI, Excel</span>
+                </div>
+                <div class="flex justify-between gap-2 py-2 border-b border-slate-200/70 dark:border-slate-800">
+                  <span class="text-slate-500 dark:text-slate-400">Certification</span>
+                  <span class="font-semibold text-right">AWS DEA-C01</span>
+                </div>
+                <div class="flex justify-between gap-2 py-2">
+                  <span class="text-slate-500 dark:text-slate-400">Education</span>
+                  <span class="font-semibold text-right">B.Tech (CGPA: 7.4)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6 Animated Impact KPI Cards (Strictly from Resume) -->
+        <div id="kpi-grid" class="mt-12 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+          <div class="glass-card rounded-2xl p-4 sm:p-5 text-center hover:-translate-y-0.5 transition-transform">
+            <p class="text-2xl sm:text-3xl font-extrabold font-mono accent-text">
+              <span class="kpi-counter" data-target="3" data-suffix=" Years">3 Years</span>
+            </p>
+            <p class="mt-1.5 text-xs text-slate-600 dark:text-slate-400 font-medium">Amazon Last Mile Analytics &amp; Quality</p>
+          </div>
+          <div class="glass-card rounded-2xl p-4 sm:p-5 text-center hover:-translate-y-0.5 transition-transform">
+            <p class="text-2xl sm:text-3xl font-extrabold font-mono accent-text">
+              <span class="kpi-counter" data-target="20" data-suffix="%">20%</span>
+            </p>
+            <p class="mt-1.5 text-xs text-slate-600 dark:text-slate-400 font-medium">Improvement in Delivery Efficiency</p>
+          </div>
+          <div class="glass-card rounded-2xl p-4 sm:p-5 text-center hover:-translate-y-0.5 transition-transform">
+            <p class="text-2xl sm:text-3xl font-extrabold font-mono accent-text">
+              <span class="kpi-counter" data-target="30" data-suffix="%">30%</span>
+            </p>
+            <p class="mt-1.5 text-xs text-slate-600 dark:text-slate-400 font-medium">Reduction in Manual Reporting Effort</p>
+          </div>
+          <div class="glass-card rounded-2xl p-4 sm:p-5 text-center hover:-translate-y-0.5 transition-transform">
+            <p class="text-2xl sm:text-3xl font-extrabold font-mono accent-text">
+              <span class="kpi-counter" data-target="95" data-suffix="%+">95%+</span>
+            </p>
+            <p class="mt-1.5 text-xs text-slate-600 dark:text-slate-400 font-medium">Data Accuracy Across MIS &amp; Dashboards</p>
+          </div>
+          <div class="glass-card rounded-2xl p-4 sm:p-5 text-center hover:-translate-y-0.5 transition-transform">
+            <p class="text-2xl sm:text-3xl font-extrabold font-mono accent-text">
+              <span class="kpi-counter" data-target="15" data-suffix="%">15%</span>
+            </p>
+            <p class="mt-1.5 text-xs text-slate-600 dark:text-slate-400 font-medium">Overall Quality Improvement</p>
+          </div>
+          <div class="glass-card rounded-2xl p-4 sm:p-5 text-center hover:-translate-y-0.5 transition-transform">
+            <p class="text-2xl sm:text-3xl font-extrabold font-mono accent-text">
+              <span class="kpi-counter" data-target="6" data-suffix="x">6x</span>
+            </p>
+            <p class="mt-1.5 text-xs text-slate-600 dark:text-slate-400 font-medium">Excellence Awards</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. CORE COMPETENCIES ==================== -->
+    <section id="skills" class="py-16 sm:py-20 bg-slate-100/70 dark:bg-slate-900/40 border-y border-slate-200/80 dark:border-slate-800/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+          <div>
+            <span class="text-xs font-mono uppercase tracking-widest accent-text font-semibold">Core Competencies</span>
+            <h2 class="mt-1.5 text-3xl sm:text-4xl font-extrabold tracking-tight">Technical &amp; Analytical Skills</h2>
+          </div>
+
+          <!-- Live Search Input -->
+          <div class="w-full lg:w-72">
+            <label for="skill-search" class="sr-only">Search competencies</label>
+            <input id="skill-search" type="search" placeholder="Search skills (e.g., Redshift, DAX, Python)..." class="w-full px-4 py-2.5 rounded-xl glass-card text-sm focus:outline-none focus:ring-2 focus:ring-sky-500" />
+          </div>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div id="skill-filters" class="reveal flex flex-wrap gap-2 mb-8">
+          <button type="button" data-skill-cat="all" class="skill-tab px-3.5 py-2 rounded-xl text-xs font-semibold accent-gradient text-white">All</button>
+          <button type="button" data-skill-cat="Data & Analytics" class="skill-tab px-3.5 py-2 rounded-xl text-xs font-semibold glass-card">Data &amp; Analytics</button>
+          <button type="button" data-skill-cat="BI & Reporting" class="skill-tab px-3.5 py-2 rounded-xl text-xs font-semibold glass-card">BI &amp; Reporting</button>
+          <button type="button" data-skill-cat="Analytics & Quality" class="skill-tab px-3.5 py-2 rounded-xl text-xs font-semibold glass-card">Analytics &amp; Quality</button>
+          <button type="button" data-skill-cat="Tools & Platforms" class="skill-tab px-3.5 py-2 rounded-xl text-xs font-semibold glass-card">Tools &amp; Platforms</button>
+        </div>
+
+        <div id="skills-grid" class="reveal grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. PROFESSIONAL EXPERIENCE & INTERNSHIP ==================== -->
+    <section id="experience" class="py-16 sm:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <span class="text-xs font-mono uppercase tracking-widest accent-text font-semibold">Career Timeline</span>
+            <h2 class="mt-1.5 text-3xl sm:text-4xl font-extrabold tracking-tight">Professional Experience &amp; Internship</h2>
+          </div>
+
+          <div id="exp-filters" class="flex flex-wrap gap-2">
+            <button type="button" data-exp-filter="all" class="exp-tab px-4 py-2 rounded-xl text-xs font-semibold accent-gradient text-white">All</button>
+            <button type="button" data-exp-filter="amazon" class="exp-tab px-4 py-2 rounded-xl text-xs font-semibold glass-card">Amazon</button>
+            <button type="button" data-exp-filter="internship" class="exp-tab px-4 py-2 rounded-xl text-xs font-semibold glass-card">Internship</button>
+          </div>
+        </div>
+
+        <div id="timeline-container" class="reveal space-y-6"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. INTERACTIVE AUTOMATED REPORTING PIPELINE ==================== -->
+    <section id="pipeline" class="py-16 sm:py-20 bg-slate-100/70 dark:bg-slate-900/40 border-y border-slate-200/80 dark:border-slate-800/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <span class="text-xs font-mono uppercase tracking-widest accent-text font-semibold">Amazon Redshift &amp; DataCentral Workflow</span>
+            <h2 class="mt-1.5 text-3xl sm:text-4xl font-extrabold tracking-tight">Automated Auditor Productivity Reporting</h2>
+            <p class="mt-2 text-sm sm:text-base text-slate-600 dark:text-slate-400 max-w-2xl">
+              Click any stage or activate the flow highlight to inspect the 4-stage reporting pipeline built at Amazon.
+            </p>
+          </div>
+
+          <button type="button" id="pipeline-flow-btn" class="shrink-0 inline-flex items-center justify-center gap-2.5 px-5 py-3 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-500 text-white font-bold text-sm shadow-lg hover:opacity-95 transition-opacity">
+            <span id="pipeline-dot" class="w-2.5 h-2.5 rounded-full bg-white"></span>
+            <span id="pipeline-btn-text">Highlight Pipeline Flow</span>
+          </button>
+        </div>
+
+        <!-- 4 Clickable Stages -->
+        <div id="workflow-diagram" class="reveal glass-card rounded-3xl p-5 sm:p-7 mb-6">
+          <div class="flex flex-col lg:flex-row items-center justify-between gap-3">
+            <button type="button" data-stage="redshift" class="stage-node w-full lg:flex-1 p-4 rounded-2xl border-2 accent-node-active text-left transition-all hover:scale-[1.02]">
+              <span class="text-[11px] font-mono font-bold accent-text">STAGE 01</span>
+              <p class="font-bold text-sm mt-1">Amazon Redshift SQL</p>
+              <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-1">CTEs, CASE statements, window functions, time zone conversion</p>
+            </button>
+
+            <div class="flow-track w-1 h-7 lg:w-10 lg:h-1 bg-slate-300 dark:bg-slate-700 rounded-full shrink-0" aria-hidden="true">
+              <div class="flow-pulse flow-pulse-h hidden lg:block"></div>
+              <div class="flow-pulse flow-pulse-v block lg:hidden"></div>
+            </div>
+
+            <button type="button" data-stage="percentile" class="stage-node w-full lg:flex-1 p-4 rounded-2xl border-2 border-slate-200 dark:border-slate-700/80 text-left transition-all hover:scale-[1.02]">
+              <span class="text-[11px] font-mono font-bold text-amber-500">STAGE 02</span>
+              <p class="font-bold text-sm mt-1">Productivity Percentiles</p>
+              <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-1">Auditor- and queue-level P30 / P50 / P70 / P90 calculation</p>
+            </button>
+
+            <div class="flow-track w-1 h-7 lg:w-10 lg:h-1 bg-slate-300 dark:bg-slate-700 rounded-full shrink-0" aria-hidden="true">
+              <div class="flow-pulse flow-pulse-h hidden lg:block" style="animation-delay: 0.35s"></div>
+              <div class="flow-pulse flow-pulse-v block lg:hidden" style="animation-delay: 0.35s"></div>
+            </div>
+
+            <button type="button" data-stage="datacentral" class="stage-node w-full lg:flex-1 p-4 rounded-2xl border-2 border-slate-200 dark:border-slate-700/80 text-left transition-all hover:scale-[1.02]">
+              <span class="text-[11px] font-mono font-bold text-purple-400">STAGE 03</span>
+              <p class="font-bold text-sm mt-1">DataCentral ETL Manager</p>
+              <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-1">Two-hour scheduled execution and HTML email publishing</p>
+            </button>
+
+            <div class="flow-track w-1 h-7 lg:w-10 lg:h-1 bg-slate-300 dark:bg-slate-700 rounded-full shrink-0" aria-hidden="true">
+              <div class="flow-pulse flow-pulse-h hidden lg:block" style="animation-delay: 0.7s"></div>
+              <div class="flow-pulse flow-pulse-v block lg:hidden" style="animation-delay: 0.7s"></div>
+            </div>
+
+            <button type="button" data-stage="elmo" class="stage-node w-full lg:flex-1 p-4 rounded-2xl border-2 border-slate-200 dark:border-slate-700/80 text-left transition-all hover:scale-[1.02]">
+              <span class="text-[11px] font-mono font-bold text-emerald-500">STAGE 04</span>
+              <p class="font-bold text-sm mt-1">ELMO Distribution</p>
+              <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-1">Automated delivery to 85-member auditor mailing list</p>
+            </button>
+          </div>
+        </div>
+
+        <!-- Stage Details Panel -->
+        <div id="stage-inspector" class="reveal glass-card rounded-3xl p-6 sm:p-8 space-y-4"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. PERSONAL PROJECTS ==================== -->
+    <section id="projects" class="py-16 sm:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <span class="text-xs font-mono uppercase tracking-widest accent-text font-semibold">Personal Projects</span>
+            <h2 class="mt-1.5 text-3xl sm:text-4xl font-extrabold tracking-tight">Analytics &amp; BI Projects</h2>
+          </div>
+
+          <div id="project-filters" class="flex flex-wrap gap-2">
+            <button type="button" data-proj-filter="all" class="proj-tab px-3.5 py-2 rounded-xl text-xs font-semibold accent-gradient text-white">All</button>
+            <button type="button" data-proj-filter="Amazon QuickSight" class="proj-tab px-3.5 py-2 rounded-xl text-xs font-semibold glass-card">Amazon QuickSight</button>
+            <button type="button" data-proj-filter="SQL" class="proj-tab px-3.5 py-2 rounded-xl text-xs font-semibold glass-card">SQL</button>
+            <button type="button" data-proj-filter="Python" class="proj-tab px-3.5 py-2 rounded-xl text-xs font-semibold glass-card">Python</button>
+            <button type="button" data-proj-filter="Power BI" class="proj-tab px-3.5 py-2 rounded-xl text-xs font-semibold glass-card">Power BI</button>
+          </div>
+        </div>
+
+        <div id="projects-grid" class="reveal grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. CERTIFICATION, EDUCATION & AWARDS ==================== -->
+    <section id="credentials" class="py-16 sm:py-20 bg-slate-100/70 dark:bg-slate-900/40 border-y border-slate-200/80 dark:border-slate-800/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal mb-10">
+          <span class="text-xs font-mono uppercase tracking-widest accent-text font-semibold">Credentials &amp; Recognition</span>
+          <h2 class="mt-1.5 text-3xl sm:text-4xl font-extrabold tracking-tight">Certification, Education &amp; Awards</h2>
+        </div>
+
+        <div class="reveal grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <!-- Certification Card with 3D Hover-Tilt Hexagon SVG Badge -->
+          <div class="glass-card rounded-3xl p-6 flex flex-col justify-between space-y-5">
+            <div>
+              <span class="text-xs font-mono uppercase tracking-wider accent-text font-bold">Certification</span>
+              <h3 class="mt-1 text-xl font-extrabold">AWS Certified Data Engineer - Associate (DEA-C01)</h3>
+              <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">AWS &bull; Nov 2026 &ndash; Nov 2029</p>
+            </div>
+
+            <div class="badge-tilt-wrap flex justify-center py-2">
+              <div id="aws-badge-card" class="w-44 h-48 flex items-center justify-center cursor-pointer" title="AWS Certified Data Engineer - Associate (DEA-C01)">
+                <svg viewBox="0 0 220 248" class="w-full h-full drop-shadow-xl" role="img" aria-label="AWS Certified Data Engineer Associate Hexagon Badge">
+                  <defs>
+                    <linearGradient id="hexOuter" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#38BDF8" />
+                      <stop offset="100%" stop-color="#1D4ED8" />
+                    </linearGradient>
+                    <linearGradient id="hexInner" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#2563EB" />
+                      <stop offset="100%" stop-color="#0F172A" />
+                    </linearGradient>
+                  </defs>
+                  <polygon points="110,6 212,64 212,184 110,242 8,184 8,64" fill="url(#hexOuter)" />
+                  <polygon points="110,16 202,69 202,179 110,232 18,179 18,69" fill="url(#hexInner)" />
+                  <text x="110" y="64" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-weight="800" font-size="22">aws</text>
+                  <text x="110" y="84" text-anchor="middle" fill="#CBD5E1" font-family="Inter, sans-serif" font-weight="500" font-size="13">certified</text>
+                  <line x1="48" y1="98" x2="172" y2="98" stroke="#60A5FA" stroke-width="1.5" opacity="0.7" />
+                  <text x="110" y="128" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-weight="800" font-size="20">Data</text>
+                  <text x="110" y="152" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-weight="800" font-size="20">Engineer</text>
+                  <line x1="48" y1="168" x2="172" y2="168" stroke="#60A5FA" stroke-width="1.5" opacity="0.7" />
+                  <text x="110" y="191" text-anchor="middle" fill="#38BDF8" font-family="JetBrains Mono, monospace" font-weight="700" font-size="12" letter-spacing="2">ASSOCIATE</text>
+                  <text x="110" y="210" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-weight="600" font-size="10">DEA-C01</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Education Card with Animated CGPA Ring (7.4 / 10) -->
+          <div id="education-card" class="glass-card rounded-3xl p-6 flex flex-col justify-between space-y-5">
+            <div>
+              <span class="text-xs font-mono uppercase tracking-wider accent-text font-bold">Education</span>
+              <h3 class="mt-1 text-xl font-extrabold">TKR College of Engineering &amp; Technology</h3>
+              <p class="mt-1 text-sm font-medium text-slate-700 dark:text-slate-300">Bachelor of Technology [Mechanical Engineering]</p>
+              <p class="mt-1 text-xs font-mono text-slate-500 dark:text-slate-400">Jun 2019 &ndash; Jun 2022</p>
+            </div>
+
+            <div class="flex items-center gap-4 pt-2">
+              <div class="relative w-24 h-24 shrink-0">
+                <svg class="w-24 h-24 -rotate-90" viewBox="0 0 96 96" role="img" aria-label="CGPA 7.4 out of 10">
+                  <circle cx="48" cy="48" r="38" fill="none" stroke="currentColor" stroke-width="8" class="text-slate-200 dark:text-slate-800" />
+                  <circle id="cgpa-ring" cx="48" cy="48" r="38" fill="none" stroke="url(#cgpaGrad)" stroke-width="8" stroke-linecap="round" stroke-dasharray="238.76" stroke-dashoffset="238.76" style="transition: stroke-dashoffset 1.2s ease-out;" />
+                  <defs>
+                    <linearGradient id="cgpaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#2563EB" />
+                      <stop offset="100%" stop-color="#38BDF8" />
+                    </linearGradient>
+                  </defs>
+                </svg>
+                <div class="absolute inset-0 flex flex-col items-center justify-center">
+                  <span class="text-lg font-extrabold font-mono">7.4</span>
+                  <span class="text-[10px] font-mono text-slate-500">/ 10</span>
+                </div>
+              </div>
+              <div>
+                <p class="text-xs font-mono uppercase text-slate-500 dark:text-slate-400">Academic Score</p>
+                <p class="text-base font-extrabold">CGPA: 7.4</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Awards & Recognition Card -->
+          <div class="glass-card rounded-3xl p-6 flex flex-col justify-between space-y-5">
+            <div>
+              <span class="text-xs font-mono uppercase tracking-wider accent-text font-bold">Awards &amp; Recognition</span>
+              <h3 class="mt-1 text-xl font-extrabold">Honors &amp; Achievements</h3>
+            </div>
+
+            <div class="space-y-4">
+              <div class="p-4 rounded-2xl bg-slate-100/80 dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800">
+                <p class="font-bold text-sm accent-text">Excellence Awards (6x)</p>
+                <p class="mt-1 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                  Recognized for providing insights that strengthened team performance and decision-making.
+                </p>
+              </div>
+              <div class="p-4 rounded-2xl bg-slate-100/80 dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800">
+                <p class="font-bold text-sm accent-text">Recognition Certificate</p>
+                <p class="mt-1 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                  Acknowledged for competitive mindset, strong work ethic, continuous learning, and stable performance.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. CONTACT SECTION ==================== -->
+    <section id="contact" class="py-16 sm:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal mb-10">
+          <span class="text-xs font-mono uppercase tracking-widest accent-text font-semibold">Get in Touch</span>
+          <h2 class="mt-1.5 text-3xl sm:text-4xl font-extrabold tracking-tight">Contact Information</h2>
+        </div>
+
+        <div class="reveal grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <!-- Contact Cards -->
+          <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
+            <div class="glass-card rounded-2xl p-4 flex items-center justify-between gap-3">
+              <div>
+                <p class="text-[11px] font-mono uppercase text-slate-500 dark:text-slate-400">Phone</p>
+                <a href="tel:+919949292889" class="text-sm font-bold hover:underline">+91-9949292889</a>
+              </div>
+              <button type="button" data-copy="+91-9949292889" class="px-3 py-1.5 rounded-lg accent-bg-soft border text-xs font-semibold accent-text">Copy</button>
+            </div>
+
+            <div class="glass-card rounded-2xl p-4 flex items-center justify-between gap-3">
+              <div class="min-w-0">
+                <p class="text-[11px] font-mono uppercase text-slate-500 dark:text-slate-400">Email</p>
+                <a href="mailto:balakrishnaraja333@gmail.com" class="text-sm font-bold hover:underline break-all">balakrishnaraja333@gmail.com</a>
+              </div>
+              <button type="button" data-copy="balakrishnaraja333@gmail.com" class="shrink-0 px-3 py-1.5 rounded-lg accent-bg-soft border text-xs font-semibold accent-text">Copy</button>
+            </div>
+
+            <div class="glass-card rounded-2xl p-4 flex items-center justify-between gap-3">
+              <div class="min-w-0">
+                <p class="text-[11px] font-mono uppercase text-slate-500 dark:text-slate-400">LinkedIn</p>
+                <a href="https://www.linkedin.com/in/mangali-balakrishna-380380254?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="text-sm font-bold text-sky-600 dark:text-sky-400 hover:underline">Visit LinkedIn Profile &nearr;</a>
+              </div>
+              <button type="button" data-copy="https://www.linkedin.com/in/mangali-balakrishna-380380254?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="shrink-0 px-3 py-1.5 rounded-lg accent-bg-soft border text-xs font-semibold accent-text">Copy URL</button>
+            </div>
+
+            <div class="glass-card rounded-2xl p-4 flex items-center justify-between gap-3">
+              <div>
+                <p class="text-[11px] font-mono uppercase text-slate-500 dark:text-slate-400">Location</p>
+                <p class="text-sm font-bold">Hyderabad</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg text-[11px] font-mono bg-slate-200/80 dark:bg-slate-800 text-slate-600 dark:text-slate-300">India</span>
+            </div>
+          </div>
+
+          <!-- Quick Message Mailto Form -->
+          <div class="lg:col-span-7 glass-card rounded-3xl p-6 sm:p-8">
+            <h3 class="text-xl font-extrabold mb-1">Send a Quick Message</h3>
+            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mb-5">
+              Composes an email directly to <span class="font-mono">balakrishnaraja333@gmail.com</span> using your default mail client.
+            </p>
+            <form id="contact-form" class="space-y-4" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="cf-name" class="block text-xs font-semibold mb-1.5">Your Name</label>
+                  <input id="cf-name" type="text" required placeholder="e.g., Recruiter / Hiring Manager" class="w-full px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500" />
+                </div>
+                <div>
+                  <label for="cf-subject" class="block text-xs font-semibold mb-1.5">Subject</label>
+                  <input id="cf-subject" type="text" required placeholder="e.g., Data Analyst Opportunity" class="w-full px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500" />
+                </div>
+              </div>
+              <div>
+                <label for="cf-message" class="block text-xs font-semibold mb-1.5">Message</label>
+                <textarea id="cf-message" rows="4" required placeholder="Write your message here..." class="w-full px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500"></textarea>
+              </div>
+              <p id="cf-error" class="hidden text-xs font-semibold text-rose-500">Please fill in your name, subject, and message.</p>
+              <button type="submit" class="px-6 py-3 rounded-xl accent-gradient text-white font-bold text-sm shadow-lg hover:opacity-95 transition-opacity">
+                Open Email Draft &rarr;
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="border-t border-slate-200/80 dark:border-slate-800/80 py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 dark:text-slate-400">
+      <p>&copy; Mangali Balakrishna &bull; Hyderabad</p>
+      <div class="flex flex-wrap items-center gap-4 font-semibold">
+        <a href="tel:+919949292889" class="hover:text-sky-500">+91-9949292889</a>
+        <a href="mailto:balakrishnaraja333@gmail.com" class="hover:text-sky-500">balakrishnaraja333@gmail.com</a>
+        <a href="https://www.linkedin.com/in/mangali-balakrishna-380380254?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="hover:text-sky-500">LinkedIn</a>
+        <button type="button" data-open-resume="true" class="accent-text hover:underline">ATS Resume</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== PROJECT DETAILS MODAL ==================== -->
+  <div id="project-modal" role="dialog" aria-modal="true" aria-labelledby="project-modal-title" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/75 backdrop-blur-sm">
+    <div class="relative w-full max-w-2xl max-h-[88vh] overflow-y-auto glass-card rounded-3xl p-6 sm:p-8 shadow-2xl">
+      <button type="button" data-close-modal="project-modal" aria-label="Close project details" class="absolute top-4 right-4 w-9 h-9 rounded-xl bg-slate-200/80 dark:bg-slate-800 flex items-center justify-center font-bold hover:opacity-80">&times;</button>
+      <div id="project-modal-content" class="space-y-4 pr-6"></div>
+    </div>
+  </div>
+
+  <!-- ==================== ATS RESUME MODAL ==================== -->
+  <div id="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 bg-slate-950/80 backdrop-blur-sm">
+    <div class="w-full max-w-4xl max-h-[92vh] flex flex-col bg-white dark:bg-slate-900 rounded-3xl shadow-2xl border border-slate-200 dark:border-slate-700 overflow-hidden">
+      <!-- Modal Header -->
+      <div class="px-5 py-4 border-b border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3 bg-slate-50 dark:bg-slate-950">
+        <h3 id="resume-modal-title" class="font-extrabold text-sm sm:text-base">ATS Resume &mdash; Mangali Balakrishna</h3>
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" id="print-resume-btn" class="px-3.5 py-2 rounded-xl accent-gradient text-white text-xs font-bold hover:opacity-95">Print / Save as PDF</button>
+          <button type="button" id="download-resume-btn" class="px-3.5 py-2 rounded-xl bg-slate-200 dark:bg-slate-800 text-xs font-bold hover:opacity-90">Download Resume (.html)</button>
+          <button type="button" data-close-modal="resume-modal" aria-label="Close resume modal" class="w-8 h-8 rounded-xl bg-slate-200 dark:bg-slate-800 flex items-center justify-center font-bold hover:opacity-80">&times;</button>
+        </div>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-4 sm:p-6 overflow-y-auto bg-slate-100 dark:bg-slate-950/60">
+        <div id="ats-resume-preview" class="bg-white text-slate-900 rounded-xl shadow-md p-6 sm:p-8 text-[12px] leading-relaxed"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dedicated Print Container -->
+  <div id="print-resume-sheet" aria-hidden="true"></div>
+
+  <!-- ==================== VANILLA ES6 JAVASCRIPT ==================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      'use strict';
+
+      var LINKEDIN_URL = 'https://www.linkedin.com/in/mangali-balakrishna-380380254?utm_source=share_via&utm_content=profile&utm_medium=member_android';
+
+      /* ---------- SAFE STORAGE HELPERS ---------- */
+      function safeGetStorage(key) {
+        try {
+          return window.localStorage.getItem(key);
+        } catch (err) {
+          return null;
+        }
+      }
+
+      function safeSetStorage(key, value) {
+        try {
+          window.localStorage.setItem(key, value);
+        } catch (err) {
+          /* Ignore storage errors in sandboxed iframes */
+        }
+      }
+
+      /* ---------- TOAST NOTIFICATION ---------- */
+      var toastTimer = null;
+      var toastEl = document.getElementById('toast');
+      var toastMsgEl = document.getElementById('toast-message');
+
+      function showToast(message) {
+        if (!toastEl || !toastMsgEl) return;
+        if (toastTimer) {
+          clearTimeout(toastTimer);
+          toastTimer = null;
+        }
+        toastMsgEl.textContent = message;
+        toastEl.classList.remove('opacity-0', 'translate-y-3');
+        toastEl.classList.add('opacity-100', 'translate-y-0');
+        toastTimer = setTimeout(function () {
+          toastEl.classList.remove('opacity-100', 'translate-y-0');
+          toastEl.classList.add('opacity-0', 'translate-y-3');
+        }, 2400);
+      }
+
+      /* ---------- SAFE CLIPBOARD COPY ---------- */
+      function fallbackCopy(text) {
+        try {
+          var ta = document.createElement('textarea');
+          ta.value = text;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.left = '-9999px';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          showToast('Copied to clipboard');
+        } catch (err) {
+          showToast('Copy not supported in this browser');
+        }
+      }
+
+      function copyText(text) {
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+          navigator.clipboard.writeText(text).then(function () {
+            showToast('Copied to clipboard');
+          }).catch(function () {
+            fallbackCopy(text);
+          });
+        } else {
+          fallbackCopy(text);
+        }
+      }
+
+      /* ---------- THEME & ACCENT PERSISTENCE ---------- */
+      var htmlEl = document.documentElement;
+      var savedTheme = safeGetStorage('mb_theme');
+      if (savedTheme === 'light') {
+        htmlEl.classList.remove('dark');
+      } else if (savedTheme === 'dark') {
+        htmlEl.classList.add('dark');
+      }
+
+      var savedAccent = safeGetStorage('mb_accent');
+      if (savedAccent === 'blue' || savedAccent === 'emerald' || savedAccent === 'amber') {
+        htmlEl.setAttribute('data-accent', savedAccent);
+      }
+
+      function updateAccentButtons(activeAccent) {
+        var btns = document.querySelectorAll('[data-accent-btn]');
+        btns.forEach(function (btn) {
+          var isMatch = btn.getAttribute('data-accent-btn') === activeAccent;
+          btn.classList.toggle('ring-2', isMatch);
+          btn.classList.toggle('ring-offset-2', isMatch);
+        });
+      }
+      updateAccentButtons(htmlEl.getAttribute('data-accent') || 'blue');
+
+      var themeToggleBtn = document.getElementById('theme-toggle');
+      if (themeToggleBtn) {
+        themeToggleBtn.addEventListener('click', function () {
+          var isDark = htmlEl.classList.toggle('dark');
+          safeSetStorage('mb_theme', isDark ? 'dark' : 'light');
+        });
+      }
+
+      document.querySelectorAll('[data-accent-btn]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var accent = btn.getAttribute('data-accent-btn');
+          if (!accent) return;
+          htmlEl.setAttribute('data-accent', accent);
+          safeSetStorage('mb_accent', accent);
+          updateAccentButtons(accent);
+        });
+      });
+
+      /* ---------- MOBILE MENU ---------- */
+      var mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      var mobileMenu = document.getElementById('mobile-menu');
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', function () {
+          var isHidden = mobileMenu.classList.toggle('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+        });
+        document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileMenu.classList.add('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      /* ---------- SCROLL PROGRESS BAR ---------- */
+      var progressEl = document.getElementById('scroll-progress');
+      window.addEventListener('scroll', function () {
+        if (!progressEl) return;
+        var scrollTop = window.scrollY || document.documentElement.scrollTop;
+        var docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        var pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+        progressEl.style.width = pct + '%';
+      }, { passive: true });
+
+      /* ---------- REVEAL ON SCROLL ---------- */
+      var revealEls = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        var revealObs = new IntersectionObserver(function (entries, observer) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08 });
+        revealEls.forEach(function (el) { revealObs.observe(el); });
+      } else {
+        revealEls.forEach(function (el) { el.classList.add('visible'); });
+      }
+
+      /* ---------- ANIMATED KPI COUNTERS ---------- */
+      var kpiGrid = document.getElementById('kpi-grid');
+      var kpisAnimated = false;
+      function animateKpis() {
+        if (kpisAnimated) return;
+        kpisAnimated = true;
+        document.querySelectorAll('.kpi-counter').forEach(function (el) {
+          var target = parseInt(el.getAttribute('data-target'), 10);
+          var suffix = el.getAttribute('data-suffix') || '';
+          if (isNaN(target)) return;
+          var start = 0;
+          var duration = 900;
+          var startTime = performance.now();
+          function step(now) {
+            var progress = Math.min(1, (now - startTime) / duration);
+            var current = Math.round(start + (target - start) * progress);
+            el.textContent = current + suffix;
+            if (progress < 1) {
+              requestAnimationFrame(step);
+            } else {
+              el.textContent = target + suffix;
+            }
+          }
+          requestAnimationFrame(step);
+        });
+      }
+      if (kpiGrid && 'IntersectionObserver' in window) {
+        var kpiObs = new IntersectionObserver(function (entries) {
+          if (entries[0] && entries[0].isIntersecting) {
+            animateKpis();
+            kpiObs.disconnect();
+          }
+        }, { threshold: 0.2 });
+        kpiObs.observe(kpiGrid);
+      } else {
+        animateKpis();
+      }
+
+      /* ---------- CORE COMPETENCIES DATA & FILTERING ---------- */
+      var competencies = [
+        { cat: 'Data & Analytics', name: 'SQL', details: 'Amazon Redshift, MySQL, CTEs, Joins, Window Functions' },
+        { cat: 'Data & Analytics', name: 'Advanced Excel', details: 'Pivot Tables, XLOOKUP, VLOOKUP, SUMIFS, Data Validation' },
+        { cat: 'Data & Analytics', name: 'Data Cleaning & EDA', details: 'Data Cleaning, Exploratory Data Analysis' },
+        { cat: 'BI & Reporting', name: 'Power BI', details: 'DAX, Data Modelling' },
+        { cat: 'BI & Reporting', name: 'Amazon QuickSight', details: 'Operational Dashboards & Regional KPI Visibility' },
+        { cat: 'BI & Reporting', name: 'KPI & MIS Reporting', details: 'KPI Dashboards, MIS Reporting, Data Visualization' },
+        { cat: 'Analytics & Quality', name: 'Root Cause Analysis', details: 'Investigating data discrepancies & quality gaps' },
+        { cat: 'Analytics & Quality', name: 'Data Quality & SLA Tracking', details: 'Data Quality Assurance, Process Improvement, SLA Tracking' },
+        { cat: 'Analytics & Quality', name: 'Stakeholder Collaboration', details: 'Stakeholder Management, Cross-functional Collaboration' },
+        { cat: 'Tools & Platforms', name: 'DataCentral / ETL Manager', details: 'Scheduled Execution & HTML Email Publishing' },
+        { cat: 'Tools & Platforms', name: 'Python & Machine Learning', details: 'Jupyter Notebook, Python (Pandas, NumPy), Scikit-Learn' },
+        { cat: 'Tools & Platforms', name: 'Amazon S3 (Basic)', details: 'Cloud storage fundamentals within AWS' }
+      ];
+
+      var activeSkillCat = 'all';
+      var skillSearchInput = document.getElementById('skill-search');
+      var skillsGrid = document.getElementById('skills-grid');
+
+      function renderSkills() {
+        if (!skillsGrid) return;
+        var query = skillSearchInput ? skillSearchInput.value.trim().toLowerCase() : '';
+        var filtered = competencies.filter(function (item) {
+          var catOk = activeSkillCat === 'all' || item.cat === activeSkillCat;
+          var searchOk = !query ||
+            item.name.toLowerCase().indexOf(query) !== -1 ||
+            item.details.toLowerCase().indexOf(query) !== -1 ||
+            item.cat.toLowerCase().indexOf(query) !== -1;
+          return catOk && searchOk;
+        });
+
+        if (filtered.length === 0) {
+          skillsGrid.innerHTML = '<div class="col-span-full glass-card rounded-2xl p-6 text-center text-sm text-slate-500">No competencies match your search.</div>';
+          return;
+        }
+
+        skillsGrid.innerHTML = filtered.map(function (item) {
+          return [
+            '<div class="glass-card rounded-2xl p-5 hover:-translate-y-0.5 transition-transform">',
+            '  <span class="inline-block px-2.5 py-0.5 rounded-lg text-[10px] font-mono font-bold accent-bg-soft border accent-text mb-2">' + item.cat + '</span>',
+            '  <h3 class="font-extrabold text-base">' + item.name + '</h3>',
+            '  <p class="mt-1.5 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">' + item.details + '</p>',
+            '</div>'
+          ].join('');
+        }).join('');
+      }
+
+      document.querySelectorAll('.skill-tab').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          activeSkillCat = tab.getAttribute('data-skill-cat') || 'all';
+          document.querySelectorAll('.skill-tab').forEach(function (t) {
+            var isAct = t === tab;
+            t.classList.toggle('accent-gradient', isAct);
+            t.classList.toggle('text-white', isAct);
+            t.classList.toggle('glass-card', !isAct);
+          });
+          renderSkills();
+        });
+      });
+
+      if (skillSearchInput) {
+        skillSearchInput.addEventListener('input', renderSkills);
+      }
+      renderSkills();
+
+      /* ---------- EXPERIENCE & INTERNSHIP TIMELINE ---------- */
+      var timelineItems = [
+        {
+          id: 'exp-qs1',
+          cat: 'amazon',
+          role: 'Data Quality & Business Analyst (Quality Specialist I)',
+          org: 'Amazon',
+          location: 'Hyderabad',
+          period: 'Dec 2025 – Present',
+          highlights: ['3 Regional Teams', '95%+ Data Accuracy', '30% Less Manual Effort', '20% Delivery Efficiency'],
+          bullets: [
+            'Analyze operational and quality performance data using SQL, Amazon Redshift, and Advanced Excel to track SLAs, monitor KPIs, identify performance trends, and support business reviews across multiple regions, supporting data-driven decision-making.',
+            'Develop and maintain Power BI and Amazon Quick Sight dashboards for 3 regional teams, maintaining 95%+ data accuracy across MIS reports and operational dashboards while improving KPI visibility for stakeholders.',
+            'Built and validated SQL-based auditor productivity reporting using Amazon Redshift (CTEs, CASE statements, window functions, and time zone conversion) to calculate auditor- and queue-level productivity percentiles (P30/P50/P70/P90). Configured two-hour scheduled execution and HTML email publishing through Data Central ETL Manager to distribute reports directly to an 85-member auditor mailing list managed through ELMO.',
+            'Streamlined SQL and Advanced Excel reporting workflows, reducing manual reporting effort by 30%. Collaborated with teams to investigate data discrepancies and improve reporting accuracy, contributing to a 20% improvement in delivery efficiency.'
+          ]
+        },
+        {
+          id: 'exp-qa',
+          cat: 'amazon',
+          role: 'Data & Operation Analyst (Quality Associate)',
+          org: 'Amazon',
+          location: 'Hyderabad',
+          period: 'Sep 2023 – Dec 2025',
+          highlights: ['15% Overall Quality Improvement', 'Daily MIS & Dashboards'],
+          bullets: [
+            'Conducted data gathering and validation using SQL and Excel to ensure high data integrity, collaborating with Operations, Quality & Mapping teams to resolve discrepancies and drive a 15% improvement in overall quality through continuous process improvements.',
+            'Supported address validation and location quality activities to improve delivery accuracy, while preparing daily MIS reports and dashboards using SQL and Excel to provide timely insights to managers and stakeholders for performance reviews.'
+          ]
+        },
+        {
+          id: 'exp-intern',
+          cat: 'internship',
+          role: 'Data Science Intern',
+          org: 'TuringMinds.Ai.',
+          location: 'Internship',
+          period: 'Mar 2022 – Apr 2023',
+          highlights: ['Python (Pandas) EDA', 'Decision Tree (ID3)'],
+          bullets: [
+            'Performed data collection, cleaning, and exploratory data analysis (EDA) using Python (Pandas), preparing datasets and generating KPI-based reports to identify trends and business insights.',
+            'Supported analytical tasks and contributed to the development of a Decision Tree (ID3) algorithm for data analysis.'
+          ]
+        }
+      ];
+
+      var activeExpFilter = 'all';
+      var timelineContainer = document.getElementById('timeline-container');
+
+      function renderTimeline() {
+        if (!timelineContainer) return;
+        var filtered = timelineItems.filter(function (item) {
+          return activeExpFilter === 'all' || item.cat === activeExpFilter;
+        });
+
+        timelineContainer.innerHTML = filtered.map(function (t) {
+          return [
+            '<article class="glass-card rounded-3xl p-6 sm:p-7 space-y-4">',
+            '  <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-2">',
+            '    <div>',
+            '      <h3 class="text-lg sm:text-xl font-extrabold">' + t.role + '</h3>',
+            '      <p class="text-sm font-semibold accent-text">' + t.org + ' &bull; ' + t.location + '</p>',
+            '    </div>',
+            '    <span class="shrink-0 inline-block px-3 py-1 rounded-xl text-xs font-mono font-bold bg-slate-200/80 dark:bg-slate-800 text-slate-700 dark:text-slate-300">' + t.period + '</span>',
+            '  </div>',
+            '  <div class="flex flex-wrap gap-2">',
+                 t.highlights.map(function (h) {
+                   return '<span class="px-2.5 py-1 rounded-lg text-[11px] font-mono font-bold bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 border border-emerald-500/25">' + h + '</span>';
+                 }).join(''),
+            '  </div>',
+            '  <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">',
+                 t.bullets.map(function (b) {
+                   return '<li class="flex items-start gap-2.5"><span class="accent-text mt-0.5">&#9656;</span><span>' + b + '</span></li>';
+                 }).join(''),
+            '  </ul>',
+            '</article>'
+          ].join('');
+        }).join('');
+      }
+
+      document.querySelectorAll('.exp-tab').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          activeExpFilter = tab.getAttribute('data-exp-filter') || 'all';
+          document.querySelectorAll('.exp-tab').forEach(function (t) {
+            var isAct = t === tab;
+            t.classList.toggle('accent-gradient', isAct);
+            t.classList.toggle('text-white', isAct);
+            t.classList.toggle('glass-card', !isAct);
+          });
+          renderTimeline();
+        });
+      });
+      renderTimeline();
+
+      /* ---------- 4-STAGE AUTOMATED REPORTING PIPELINE ---------- */
+      var stageOrder = ['redshift', 'percentile', 'datacentral', 'elmo'];
+      var stageData = {
+        redshift: {
+          step: 'STAGE 01',
+          title: 'Amazon Redshift SQL',
+          summary: 'Built and validated SQL-based auditor productivity reporting using Amazon Redshift with CTEs, CASE statements, window functions, and time zone conversion.',
+          tags: ['Amazon Redshift', 'CTEs', 'CASE Statements', 'Window Functions', 'Time Zone Conversion']
+        },
+        percentile: {
+          step: 'STAGE 02',
+          title: 'Productivity Percentiles',
+          summary: 'Calculates auditor- and queue-level productivity percentiles (P30 / P50 / P70 / P90) to track individual and queue performance trends.',
+          tags: ['Auditor-Level', 'Queue-Level', 'P30', 'P50', 'P70', 'P90']
+        },
+        datacentral: {
+          step: 'STAGE 03',
+          title: 'DataCentral ETL Manager',
+          summary: 'Configured two-hour scheduled execution and HTML email publishing through Data Central ETL Manager, streamlining SQL and reporting workflows.',
+          tags: ['DataCentral ETL Manager', 'Two-Hour Scheduled Execution', 'HTML Email Publishing']
+        },
+        elmo: {
+          step: 'STAGE 04',
+          title: 'ELMO Distribution',
+          summary: 'Distributes automated HTML productivity reports directly to an 85-member auditor mailing list managed through ELMO.',
+          tags: ['ELMO Mailing List', '85-Member Auditor List', 'Automated Delivery']
+        }
+      };
+
+      var stageInspector = document.getElementById('stage-inspector');
+      function selectStage(key) {
+        var info = stageData[key];
+        if (!info || !stageInspector) return;
+
+        document.querySelectorAll('.stage-node').forEach(function (node) {
+          var isAct = node.getAttribute('data-stage') === key;
+          node.classList.toggle('accent-node-active', isAct);
+          node.classList.toggle('border-slate-200', !isAct);
+          node.classList.toggle('dark:border-slate-700/80', !isAct);
+        });
+
+        stageInspector.innerHTML = [
+          '<div class="flex flex-wrap items-center justify-between gap-2">',
+          '  <span class="text-xs font-mono uppercase tracking-wider accent-text font-bold">' + info.step + ' &bull; Stage Details</span>',
+          '  <span class="text-xs font-mono text-slate-500 dark:text-slate-400">Amazon Quality Specialist I</span>',
+          '</div>',
+          '<h3 class="text-xl sm:text-2xl font-extrabold">' + info.title + '</h3>',
+          '<p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed max-w-4xl">' + info.summary + '</p>',
+          '<div class="flex flex-wrap gap-2 pt-1">',
+               info.tags.map(function (t) {
+                 return '<span class="px-3 py-1 rounded-lg text-xs font-mono accent-bg-soft border accent-text">' + t + '</span>';
+               }).join(''),
+          '</div>'
+        ].join('');
+      }
+
+      document.querySelectorAll('.stage-node').forEach(function (node) {
+        node.addEventListener('click', function () {
+          var key = node.getAttribute('data-stage');
+          if (key) selectStage(key);
+        });
+      });
+      selectStage('redshift');
+
+      var flowRunning = false;
+      var flowIntervalId = null;
+      var flowIndex = 0;
+      var flowBtn = document.getElementById('pipeline-flow-btn');
+      var flowBtnText = document.getElementById('pipeline-btn-text');
+      var flowDot = document.getElementById('pipeline-dot');
+      var workflowDiagram = document.getElementById('workflow-diagram');
+
+      function stopPipelineFlow() {
+        flowRunning = false;
+        if (flowIntervalId) {
+          clearInterval(flowIntervalId);
+          flowIntervalId = null;
+        }
+        if (workflowDiagram) workflowDiagram.classList.remove('flow-active');
+        if (flowBtnText) flowBtnText.textContent = 'Highlight Pipeline Flow';
+        if (flowDot) flowDot.classList.remove('animate-ping');
+      }
+
+      if (flowBtn) {
+        flowBtn.addEventListener('click', function () {
+          if (flowRunning) {
+            stopPipelineFlow();
+            return;
+          }
+          stopPipelineFlow();
+          flowRunning = true;
+          flowIndex = 0;
+          if (workflowDiagram) workflowDiagram.classList.add('flow-active');
+          if (flowBtnText) flowBtnText.textContent = 'Stop Pipeline Highlight';
+          if (flowDot) flowDot.classList.add('animate-ping');
+          selectStage(stageOrder[flowIndex]);
+          flowIntervalId = setInterval(function () {
+            flowIndex = (flowIndex + 1) % stageOrder.length;
+            selectStage(stageOrder[flowIndex]);
+          }, 1800);
+        });
+      }
+
+      /* ---------- PERSONAL PROJECTS (ONLY 3 FROM RESUME) ---------- */
+      var qsFocusMap = {
+        'All Views': 'Tracks case reversals, auditor performance, quality trends, auditor remarks, appeal status, review decisions, and monthly quality summaries.',
+        'Case Reversals': 'Monitors case reversals across individual cases to identify recurring quality gaps.',
+        'Appeal Status': 'Integrates appeal status tracking alongside review decisions for case-level visibility.',
+        'Review Decisions': 'Consolidates review decisions to support comprehensive case-level analysis.',
+        'Auditor Remarks': 'Surfaces auditor remarks directly within interactive filters to reduce manual case-level tracking effort.',
+        'Monthly Summaries': 'Aggregates monthly quality summaries to monitor auditor performance and quality trends.'
+      };
+      var qsChips = Object.keys(qsFocusMap);
+
+      var projects = [
+        {
+          id: 'quicksight',
+          tools: ['Amazon QuickSight'],
+          tags: ['Amazon Quick Sight'],
+          title: 'Quality & Performance Analytics Dashboard',
+          summary: 'Developed an interactive dashboard prototype using a personal dataset to track case reversals, auditor performance, and quality trends.',
+          bullets: [
+            'Developed an interactive dashboard prototype using a personal dataset to track case reversals, auditor performance, and quality trends.',
+            'Integrated auditor remarks, appeal status, review decisions, and monthly quality summaries for comprehensive case-level analysis.',
+            'Created interactive filters to monitor individual cases, identify quality gaps, and reduce manual case-level tracking effort.'
+          ],
+          hasQuickSightChips: true,
+          hasRevenueDonut: false
+        },
+        {
+          id: 'bank',
+          tools: ['SQL', 'Python'],
+          tags: ['SQL', 'Python'],
+          title: 'Bank Report Analysis',
+          summary: 'Queried, cleaned, and transformed relational database datasets using SQL and built Logistic Regression and Decision Tree models in Python.',
+          bullets: [
+            'Queried, cleaned, and transformed relational database datasets using SQL to ensure high-quality data for analysis. Executed comprehensive data variance analysis and debugged complex SQL queries.',
+            'Built machine learning models using Python (NumPy, Pandas, Scikit-Learn), applying Logistic Regression and Decision Trees, and evaluated model performance using training and testing datasets.'
+          ],
+          hasQuickSightChips: false,
+          hasRevenueDonut: false
+        },
+        {
+          id: 'sales',
+          tools: ['SQL', 'Power BI'],
+          tags: ['SQL', 'Power BI', 'DAX', 'Live Dashboard', 'Presentation'],
+          title: 'Sales and Orders Analysis',
+          summary: 'Performed SQL KPI analysis and built interactive Power BI dashboards identifying the top three revenue-driving locations contributing 67% of total sales.',
+          bullets: [
+            'Performed data cleaning, transformation, and KPI analysis using SQL to evaluate sales performance, order trends, peak business periods, and product performance.',
+            'Developed interactive Power BI dashboards to visualize sales by date, time, and location, enabling business insights that identified the top three revenue-driving locations contributing 67% of total sales.'
+          ],
+          hasQuickSightChips: false,
+          hasRevenueDonut: true
+        }
+      ];
+
+      function buildQuickSightPreviewHtml() {
+        return [
+          '<div class="qs-preview-box p-3.5 rounded-2xl bg-slate-100 dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800 space-y-2.5">',
+          '  <p class="text-[10px] font-mono uppercase tracking-wider font-bold accent-text">Interactive Filter Preview</p>',
+          '  <div class="flex flex-wrap gap-1.5">',
+               qsChips.map(function (chip, idx) {
+                 var activeCls = idx === 0
+                   ? 'accent-gradient text-white border-transparent'
+                   : 'bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-300 dark:border-slate-700';
+                 return '<button type="button" data-qs-chip="' + chip + '" class="qs-chip px-2 py-1 rounded-lg text-[10px] font-mono font-semibold border transition-colors ' + activeCls + '">' + chip + '</button>';
+               }).join(''),
+          '  </div>',
+          '  <p class="qs-focus-desc text-xs text-slate-600 dark:text-slate-300 leading-relaxed">' + qsFocusMap['All Views'] + '</p>',
+          '</div>'
+        ].join('');
+      }
+
+      function buildRevenueDonutHtml() {
+        /* Circumference for r=34 is 2 * PI * 34 = 213.63; 67% = 143.13 */
+        return [
+          '<div class="p-3.5 rounded-2xl bg-slate-100 dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800 flex items-center gap-4">',
+          '  <svg class="w-16 h-16 shrink-0 -rotate-90" viewBox="0 0 84 84" role="img" aria-label="67 percent Top 3 Locations vs 33 percent Other Locations">',
+          '    <circle cx="42" cy="42" r="34" fill="none" stroke="currentColor" stroke-width="10" class="text-slate-300 dark:text-slate-700" />',
+          '    <circle cx="42" cy="42" r="34" fill="none" stroke="#2563EB" stroke-width="10" stroke-dasharray="143.13 213.63" stroke-linecap="butt" />',
+          '  </svg>',
+          '  <div class="text-xs space-y-1">',
+          '    <p class="font-bold text-slate-800 dark:text-slate-100">Sales Concentration</p>',
+          '    <p class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-blue-600 inline-block"></span><span class="font-mono font-bold">67%</span> Top 3 Locations</p>',
+          '    <p class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-slate-400 inline-block"></span><span class="font-mono font-bold">33%</span> Other Locations</p>',
+          '  </div>',
+          '</div>'
+        ].join('');
+      }
+
+      var activeProjFilter = 'all';
+      var projectsGrid = document.getElementById('projects-grid');
+
+      function renderProjects() {
+        if (!projectsGrid) return;
+        var filtered = projects.filter(function (p) {
+          return activeProjFilter === 'all' || p.tools.indexOf(activeProjFilter) !== -1;
+        });
+
+        projectsGrid.innerHTML = filtered.map(function (p) {
+          return [
+            '<article class="glass-card rounded-3xl p-6 flex flex-col justify-between gap-5">',
+            '  <div class="space-y-3">',
+            '    <div class="flex flex-wrap gap-1.5">',
+                   p.tags.map(function (t) {
+                     return '<span class="px-2.5 py-0.5 rounded-lg text-[10px] font-mono font-bold accent-bg-soft border accent-text">' + t + '</span>';
+                   }).join(''),
+            '    </div>',
+            '    <h3 class="text-xl font-extrabold">' + p.title + '</h3>',
+            '    <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">' + p.summary + '</p>',
+                 p.hasQuickSightChips ? buildQuickSightPreviewHtml() : '',
+                 p.hasRevenueDonut ? buildRevenueDonutHtml() : '',
+            '  </div>',
+            '  <button type="button" data-open-project="' + p.id + '" class="w-full py-2.5 px-4 rounded-xl accent-bg-soft border accent-text font-bold text-sm hover:opacity-90 transition-opacity">',
+            '    View Project Details &rarr;',
+            '  </button>',
+            '</article>'
+          ].join('');
+        }).join('');
+      }
+
+      document.querySelectorAll('.proj-tab').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          activeProjFilter = tab.getAttribute('data-proj-filter') || 'all';
+          document.querySelectorAll('.proj-tab').forEach(function (t) {
+            var isAct = t === tab;
+            t.classList.toggle('accent-gradient', isAct);
+            t.classList.toggle('text-white', isAct);
+            t.classList.toggle('glass-card', !isAct);
+          });
+          renderProjects();
+        });
+      });
+      renderProjects();
+
+      /* ---------- 3D HOVER TILT ON AWS HEXAGON BADGE ---------- */
+      var badgeCard = document.getElementById('aws-badge-card');
+      if (badgeCard) {
+        badgeCard.addEventListener('mousemove', function (e) {
+          var rect = badgeCard.getBoundingClientRect();
+          var x = (e.clientX - rect.left) / rect.width - 0.5;
+          var y = (e.clientY - rect.top) / rect.height - 0.5;
+          var rotateX = (-y * 18).toFixed(2);
+          var rotateY = (x * 18).toFixed(2);
+          badgeCard.style.transform = 'rotateX(' + rotateX + 'deg) rotateY(' + rotateY + 'deg) scale(1.03)';
+        });
+        badgeCard.addEventListener('mouseleave', function () {
+          badgeCard.style.transform = 'rotateX(0deg) rotateY(0deg) scale(1)';
+        });
+      }
+
+      /* ---------- ANIMATED CGPA RING (7.4 / 10) ---------- */
+      var eduCard = document.getElementById('education-card');
+      var cgpaRing = document.getElementById('cgpa-ring');
+      var cgpaDone = false;
+      function animateCgpa() {
+        if (cgpaDone || !cgpaRing) return;
+        cgpaDone = true;
+        var circumference = 238.76;
+        cgpaRing.style.strokeDashoffset = String((circumference * (1 - 7.4 / 10)).toFixed(2));
+      }
+      if (eduCard && 'IntersectionObserver' in window) {
+        var cgpaObs = new IntersectionObserver(function (entries) {
+          if (entries[0] && entries[0].isIntersecting) {
+            animateCgpa();
+            cgpaObs.disconnect();
+          }
+        }, { threshold: 0.25 });
+        cgpaObs.observe(eduCard);
+      } else {
+        animateCgpa();
+      }
+
+      /* ---------- ATS RESUME MARKUP (EXACT RESUME CONTENT) ---------- */
+      function getAtsResumeInnerHtml() {
+        return [
+          '<div style="border-bottom:2px solid #0F172A;padding-bottom:8px;margin-bottom:10px;text-align:center;">',
+          '  <h1 style="margin:0;font-size:20px;font-weight:800;letter-spacing:0.3px;color:#0F172A;">Mangali Balakrishna</h1>',
+          '  <p style="margin:4px 0 0 0;font-size:11px;color:#334155;">',
+          '    Hyderabad &nbsp;|&nbsp; <a href="tel:+919949292889" style="color:#1D4ED8;text-decoration:none;">+91-9949292889</a> &nbsp;|&nbsp; ',
+          '    <a href="mailto:balakrishnaraja333@gmail.com" style="color:#1D4ED8;text-decoration:none;">balakrishnaraja333@gmail.com</a> &nbsp;|&nbsp; ',
+          '    <a href="' + LINKEDIN_URL + '" target="_blank" rel="noopener noreferrer" style="color:#1D4ED8;text-decoration:none;">LinkedIn</a>',
+          '  </p>',
+          '</div>',
+
+          '<div style="margin-bottom:10px;">',
+          '  <h2 style="font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:0.6px;border-bottom:1px solid #CBD5E1;padding-bottom:2px;margin:0 0 4px 0;color:#0F172A;">Professional Summary</h2>',
+          '  <p style="margin:0;color:#1E293B;">Data &amp; Analytics professional with 3 years of experience at Amazon in Last Mile Analytics &amp; Quality, specializing in SQL-based analysis, business intelligence, and operational reporting. Skilled in Amazon Redshift, Power BI, and Advanced Excel, with experience in KPI analytics, percentile-based productivity reporting (P30/P50/P70/P90), and root cause analysis. Contributed to a 20% improvement in delivery efficiency and 30% reduction in manual reporting effort through data-driven insights and reporting improvements. AWS Certified Data Engineer - Associate.</p>',
+          '</div>',
+
+          '<div style="margin-bottom:10px;">',
+          '  <h2 style="font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:0.6px;border-bottom:1px solid #CBD5E1;padding-bottom:2px;margin:0 0 4px 0;color:#0F172A;">Core Competencies</h2>',
+          '  <p style="margin:0 0 2px 0;"><strong>Data &amp; Analytics:</strong> SQL (Amazon Redshift, MySQL, CTEs, Joins, Window Functions) | Advanced Excel (Pivot Tables, XLOOKUP, VLOOKUP, SUMIFS, Data Validation) | Data Cleaning | Exploratory Data Analysis</p>',
+          '  <p style="margin:0 0 2px 0;"><strong>BI &amp; Reporting:</strong> Power BI (DAX, Data Modelling) | Amazon QuickSight | KPI Dashboards | MIS Reporting | Data Visualization</p>',
+          '  <p style="margin:0 0 2px 0;"><strong>Analytics &amp; Quality:</strong> Root Cause Analysis | Data Quality Assurance | Process Improvement | SLA Tracking | Stakeholder Management | Cross-functional Collaboration</p>',
+          '  <p style="margin:0;"><strong>Tools &amp; Platforms:</strong> Jupyter Notebook | DataCentral / ETL Manager | Amazon S3 (Basic) | Python (Pandas, NumPy) | Scikit-Learn</p>',
+          '</div>',
+
+          '<div style="margin-bottom:10px;">',
+          '  <h2 style="font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:0.6px;border-bottom:1px solid #CBD5E1;padding-bottom:2px;margin:0 0 5px 0;color:#0F172A;">Professional Experience</h2>',
+          '  <div style="margin-bottom:6px;">',
+          '    <div style="display:flex;justify-content:space-between;font-weight:700;"><span>Data Quality &amp; Business Analyst (Quality Specialist I) | Amazon | Hyderabad</span><span>Dec 2025 &ndash; Present</span></div>',
+          '    <ul style="margin:2px 0 0 16px;padding:0;list-style-type:disc;">',
+          '      <li>Analyze operational and quality performance data using SQL, Amazon Redshift, and Advanced Excel to track SLAs, monitor KPIs, identify performance trends, and support business reviews across multiple regions, supporting data-driven decision-making.</li>',
+          '      <li>Develop and maintain Power BI and Amazon Quick Sight dashboards for 3 regional teams, maintaining 95%+ data accuracy across MIS reports and operational dashboards while improving KPI visibility for stakeholders.</li>',
+          '      <li>Built and validated SQL-based auditor productivity reporting using Amazon Redshift (CTEs, CASE statements, window functions, and time zone conversion) to calculate auditor- and queue-level productivity percentiles (P30/P50/P70/P90). Configured two-hour scheduled execution and HTML email publishing through Data Central ETL Manager to distribute reports directly to an 85-member auditor mailing list managed through ELMO.</li>',
+          '      <li>Streamlined SQL and Advanced Excel reporting workflows, reducing manual reporting effort by 30%. Collaborated with teams to investigate data discrepancies and improve reporting accuracy, contributing to a 20% improvement in delivery efficiency.</li>',
+          '    </ul>',
+          '  </div>',
+          '  <div>',
+          '    <div style="display:flex;justify-content:space-between;font-weight:700;"><span>Data &amp; Operation Analyst (Quality Associate) | Amazon | Hyderabad</span><span>Sep 2023 &ndash; Dec 2025</span></div>',
+          '    <ul style="margin:2px 0 0 16px;padding:0;list-style-type:disc;">',
+          '      <li>Conducted data gathering and validation using SQL and Excel to ensure high data integrity, collaborating with Operations, Quality &amp; Mapping teams to resolve discrepancies and drive a 15% improvement in overall quality through continuous process improvements.</li>',
+          '      <li>Supported address validation and location quality activities to improve delivery accuracy, while preparing daily MIS reports and dashboards using SQL and Excel to provide timely insights to managers and stakeholders for performance reviews.</li>',
+          '    </ul>',
+          '  </div>',
+          '</div>',
+
+          '<div style="margin-bottom:10px;">',
+          '  <h2 style="font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:0.6px;border-bottom:1px solid #CBD5E1;padding-bottom:2px;margin:0 0 4px 0;color:#0F172A;">Certification</h2>',
+          '  <div style="display:flex;justify-content:space-between;font-weight:700;"><span>AWS Certified Data Engineer - Associate (DEA-C01) | AWS</span><span>Nov 2026 &ndash; Nov 2029</span></div>',
+          '</div>',
+
+          '<div style="margin-bottom:10px;">',
+          '  <h2 style="font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:0.6px;border-bottom:1px solid #CBD5E1;padding-bottom:2px;margin:0 0 4px 0;color:#0F172A;">Internship</h2>',
+          '  <div style="display:flex;justify-content:space-between;font-weight:700;"><span>Data Science Intern, TuringMinds.Ai.</span><span>Mar 2022 &ndash; Apr 2023</span></div>',
+          '  <ul style="margin:2px 0 0 16px;padding:0;list-style-type:disc;">',
+          '    <li>Performed data collection, cleaning, and exploratory data analysis (EDA) using Python (Pandas), preparing datasets and generating KPI-based reports to identify trends and business insights.</li>',
+          '    <li>Supported analytical tasks and contributed to the development of a Decision Tree (ID3) algorithm for data analysis.</li>',
+          '  </ul>',
+          '</div>',
+
+          '<div style="margin-bottom:10px;">',
+          '  <h2 style="font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:0.6px;border-bottom:1px solid #CBD5E1;padding-bottom:2px;margin:0 0 5px 0;color:#0F172A;">Personal Projects</h2>',
+          '  <div style="margin-bottom:4px;">',
+          '    <strong>Quality &amp; Performance Analytics Dashboard [Amazon Quick Sight]</strong>',
+          '    <ul style="margin:2px 0 0 16px;padding:0;list-style-type:disc;">',
+          '      <li>Developed an interactive dashboard prototype using a personal dataset to track case reversals, auditor performance, and quality trends.</li>',
+          '      <li>Integrated auditor remarks, appeal status, review decisions, and monthly quality summaries for comprehensive case-level analysis.</li>',
+          '      <li>Created interactive filters to monitor individual cases, identify quality gaps, and reduce manual case-level tracking effort.</li>',
+          '    </ul>',
+          '  </div>',
+          '  <div style="margin-bottom:4px;">',
+          '    <strong>Bank Report Analysis [SQL | Python]</strong>',
+          '    <ul style="margin:2px 0 0 16px;padding:0;list-style-type:disc;">',
+          '      <li>Queried, cleaned, and transformed relational database datasets using SQL to ensure high-quality data for analysis. Executed comprehensive data variance analysis and debugged complex SQL queries.</li>',
+          '      <li>Built machine learning models using Python (NumPy, Pandas, Scikit-Learn), applying Logistic Regression and Decision Trees, and evaluated model performance using training and testing datasets.</li>',
+          '    </ul>',
+          '  </div>',
+          '  <div>',
+          '    <strong>Sales and Orders Analysis [SQL | Power BI | DAX | Live Dashboard | Presentation]</strong>',
+          '    <ul style="margin:2px 0 0 16px;padding:0;list-style-type:disc;">',
+          '      <li>Performed data cleaning, transformation, and KPI analysis using SQL to evaluate sales performance, order trends, peak business periods, and product performance.</li>',
+          '      <li>Developed interactive Power BI dashboards to visualize sales by date, time, and location, enabling business insights that identified the top three revenue-driving locations contributing 67% of total sales.</li>',
+          '    </ul>',
+          '  </div>',
+          '</div>',
+
+          '<div style="margin-bottom:10px;">',
+          '  <h2 style="font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:0.6px;border-bottom:1px solid #CBD5E1;padding-bottom:2px;margin:0 0 4px 0;color:#0F172A;">Education</h2>',
+          '  <div style="display:flex;justify-content:space-between;font-weight:700;"><span>TKR College of Engineering &amp; Technology &mdash; Bachelor of Technology [Mechanical Engineering]</span><span>Jun 2019 &ndash; Jun 2022 | CGPA: 7.4</span></div>',
+          '</div>',
+
+          '<div>',
+          '  <h2 style="font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:0.6px;border-bottom:1px solid #CBD5E1;padding-bottom:2px;margin:0 0 4px 0;color:#0F172A;">Awards and Recognition</h2>',
+          '  <ul style="margin:2px 0 0 16px;padding:0;list-style-type:disc;">',
+          '    <li><strong>Excellence Awards (6x):</strong> Recognized for providing insights that strengthened team performance and decision-making.</li>',
+          '    <li><strong>Recognition Certificate:</strong> Acknowledged for competitive mindset, strong work ethic, continuous learning, and stable performance.</li>',
+          '  </ul>',
+          '</div>'
+        ].join('\n');
+      }
+
+      var atsPreviewEl = document.getElementById('ats-resume-preview');
+      var printSheetEl = document.getElementById('print-resume-sheet');
+      var atsHtml = getAtsResumeInnerHtml();
+      if (atsPreviewEl) atsPreviewEl.innerHTML = atsHtml;
+      if (printSheetEl) printSheetEl.innerHTML = atsHtml;
+
+      /* ---------- SAFE MODAL MANAGEMENT ---------- */
+      var projectModal = document.getElementById('project-modal');
+      var projectModalContent = document.getElementById('project-modal-content');
+      var resumeModal = document.getElementById('resume-modal');
+
+      function openModal(modalEl) {
+        if (!modalEl) return;
+        modalEl.classList.remove('hidden');
+        modalEl.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeModal(modalEl) {
+        if (!modalEl) return;
+        modalEl.classList.add('hidden');
+        modalEl.classList.remove('flex');
+        var anyOpen = (projectModal && !projectModal.classList.contains('hidden')) ||
+                      (resumeModal && !resumeModal.classList.contains('hidden'));
+        if (!anyOpen) {
+          document.body.style.overflow = '';
+        }
+      }
+
+      function openProjectModal(projectId) {
+        var proj = projects.find(function (p) { return p.id === projectId; });
+        if (!proj || !projectModalContent) return;
+        projectModalContent.innerHTML = [
+          '<div class="flex flex-wrap gap-2">',
+               proj.tags.map(function (t) {
+                 return '<span class="px-2.5 py-1 rounded-lg text-xs font-mono accent-bg-soft border accent-text">' + t + '</span>';
+               }).join(''),
+          '</div>',
+          '<h3 id="project-modal-title" class="text-2xl font-extrabold">' + proj.title + '</h3>',
+          proj.hasQuickSightChips ? buildQuickSightPreviewHtml() : '',
+          proj.hasRevenueDonut ? buildRevenueDonutHtml() : '',
+          '<ul class="space-y-2.5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">',
+               proj.bullets.map(function (b) {
+                 return '<li class="flex items-start gap-2.5"><span class="text-emerald-500 mt-0.5">&#10003;</span><span>' + b + '</span></li>';
+               }).join(''),
+          '</ul>'
+        ].join('');
+        openModal(projectModal);
+      }
+
+      /* Global Click Delegation for Dynamic & Static Buttons */
+      document.addEventListener('click', function (e) {
+        var target = e.target;
+        if (!target || typeof target.closest !== 'function') return;
+
+        var copyBtn = target.closest('[data-copy]');
+        if (copyBtn) {
+          copyText(copyBtn.getAttribute('data-copy') || '');
+          return;
+        }
+
+        var openProjBtn = target.closest('[data-open-project]');
+        if (openProjBtn) {
+          openProjectModal(openProjBtn.getAttribute('data-open-project'));
+          return;
+        }
+
+        var openResumeBtn = target.closest('[data-open-resume]');
+        if (openResumeBtn) {
+          openModal(resumeModal);
+          return;
+        }
+
+        var closeModalBtn = target.closest('[data-close-modal]');
+        if (closeModalBtn) {
+          var modalId = closeModalBtn.getAttribute('data-close-modal');
+          closeModal(document.getElementById(modalId));
+          return;
+        }
+
+        var qsChipBtn = target.closest('[data-qs-chip]');
+        if (qsChipBtn) {
+          var box = qsChipBtn.closest('.qs-preview-box');
+          var chipKey = qsChipBtn.getAttribute('data-qs-chip');
+          if (box && chipKey && qsFocusMap[chipKey]) {
+            box.querySelectorAll('.qs-chip').forEach(function (c) {
+              var active = c === qsChipBtn;
+              c.classList.toggle('accent-gradient', active);
+              c.classList.toggle('text-white', active);
+              c.classList.toggle('border-transparent', active);
+              c.classList.toggle('bg-white', !active);
+              c.classList.toggle('dark:bg-slate-800', !active);
+              c.classList.toggle('text-slate-700', !active);
+              c.classList.toggle('dark:text-slate-300', !active);
+              c.classList.toggle('border-slate-300', !active);
+              c.classList.toggle('dark:border-slate-700', !active);
+            });
+            var descEl = box.querySelector('.qs-focus-desc');
+            if (descEl) descEl.textContent = qsFocusMap[chipKey];
+          }
+          return;
+        }
+
+        /* Backdrop click to close modals */
+        if (target === projectModal) {
+          closeModal(projectModal);
+        } else if (target === resumeModal) {
+          closeModal(resumeModal);
+        }
+      });
+
+      /* Escape key closes active modals */
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          closeModal(projectModal);
+          closeModal(resumeModal);
+        }
+      });
+
+      /* ---------- PRINT & SAFE HTML RESUME DOWNLOAD ---------- */
+      var printResumeBtn = document.getElementById('print-resume-btn');
+      if (printResumeBtn) {
+        printResumeBtn.addEventListener('click', function () {
+          window.print();
+        });
+      }
+
+      var downloadResumeBtn = document.getElementById('download-resume-btn');
+      if (downloadResumeBtn) {
+        downloadResumeBtn.addEventListener('click', function () {
+          var docLines = [
+            '<!DOCTYPE html>',
+            '<html lang="en">',
+            '<head>',
+            '  <meta charset="UTF-8" />',
+            '  <meta name="viewport" content="width=device-width, initial-scale=1.0" />',
+            '  <title>Mangali Balakrishna - Resume</title>',
+            '  <style>',
+            '    body { font-family: Arial, Helvetica, sans-serif; color: #0F172A; max-width: 820px; margin: 24px auto; padding: 0 20px; font-size: 12px; line-height: 1.45; }',
+            '    @media print { body { margin: 0; padding: 0; } }',
+            '  </style>',
+            '</head>',
+            '<body>',
+            atsHtml,
+            '</body>',
+            '</html>'
+          ];
+          var blob = new Blob([docLines.join('\n')], { type: 'text/html;charset=utf-8' });
+          var url = URL.createObjectURL(blob);
+          var link = document.createElement('a');
+          link.href = url;
+          link.download = 'Mangali-Balakrishna-Resume.html';
+          document.body.appendChild(link);
+          link.click();
+          document.body.removeChild(link);
+          setTimeout(function () {
+            URL.revokeObjectURL(url);
+          }, 1500);
+          showToast('Resume HTML downloaded');
+        });
+      }
+
+      /* ---------- CONTACT FORM (MAILTO) ---------- */
+      var contactForm = document.getElementById('contact-form');
+      if (contactForm) {
+        contactForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var nameInput = document.getElementById('cf-name');
+          var subjectInput = document.getElementById('cf-subject');
+          var msgInput = document.getElementById('cf-message');
+          var errEl = document.getElementById('cf-error');
+
+          var nameVal = nameInput ? nameInput.value.trim() : '';
+          var subjectVal = subjectInput ? subjectInput.value.trim() : '';
+          var msgVal = msgInput ? msgInput.value.trim() : '';
+
+          if (!nameVal || !subjectVal || !msgVal) {
+            if (errEl) errEl.classList.remove('hidden');
+            return;
+          }
+          if (errEl) errEl.classList.add('hidden');
+
+          var mailtoUrl = 'mailto:balakrishnaraja333@gmail.com?subject=' +
+            encodeURIComponent(subjectVal) +
+            '&body=' +
+            encodeURIComponent('From: ' + nameVal + '\n\n' + msgVal);
+          window.location.href = mailtoUrl;
+          showToast('Opening email client...');
+        });
+      }
+    });
+  </script>
+</body>
+</html>
